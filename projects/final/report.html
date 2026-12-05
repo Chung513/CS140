@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chung's Final</title>
+    <link rel="stylesheet" href="final.css">
+</head>
+<body>
+    <header>
+        <h3>Hong Kong Hiking & Trail Guide</h3>
+    </header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="trails.html">Trails</a>
+        <a href="gear.html">Gear Checklist</a>
+        <a href="safety.html">Safety & Leave No Trace</a>
+        <a href="report.html">Trail Condition</a>
+    </nav>
+        <main>
+        <form action="formprocessing.html" method="post">
+            <fieldset>
+                <legend>Account</legend>
+                <div class="form-row">
+                    <label for="personname">Full Name</label>
+                    <input id="personname" type="text" name="fullname" placeholder="Full Name">
+                </div>
+
+                <div class="form-row">
+                    <label for="email">Email</label>
+                    <input type="email" name="email" id="email" value="chung@byuh.edu">
+                </div>
+
+                <div class="form-row">
+                    <label for="trailname">Trail Name</label>
+                    <select name="trailname" id="trailname">
+                        <option value=""></option>
+                        <option value=""></option>
+                        <option value=""></option>
+                        <option value=""></option>
+                        <option value=""></option>
+                        <option value=""></option>
+                        <option value=""></option>
+                        <option value=""></option>
+                        <option value=""></option>
+                        <option value=""></option>
+                        <option value=""></option>
+                        <option value=""></option>
+                        <option value=""></option>
+                        <option value=""></option>
+                        <option value=""></option>
+                    </select>
+                </div>
+                
+                <div class="form-row">
+                    <label for="date">Date Hiked</label>
+                    <input type="date" name="date" id="date">
+                </div>
+
+                <div>
+                    <label for="time">Hike Time</label>
+                    <input type="number" step="0.5" min="0">
+                </div>
+
+                <div>
+                    <label for="condition">Trail Condition</label>
+                    <select name="condition id="condition">
+                        <option value="blank"></option>
+                        <option value="clear">Dry & Clear</option>
+                        <option value="slippery">Muddy & Slippery</option>
+                        <option value="overgrown">Overgrown</option>
+                        <option value="blocked">Blocked</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="difficulty">Difficulty Rating</label>
+                    <select name="difficulty" id="difficulty">
+                        <option value="blank"></option>
+                        <option value="1">*</option>
+                        <option value="2">**</option>
+                        <option value="3">***</option>
+                        <option value="4">****</option>
+                        <option value="5">*****</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="view">View Rating</label>
+                    <select name="view" id="view">
+                        <option value="blank"></option>
+                        <option value="1">*</option>
+                        <option value="2">**</option>
+                        <option value="3">***</option>
+                        <option value="4">****</option>
+                        <option value="5">*****</option>
+                    </select>
+                </div>
+
+                <div class="form-row">
+                    <label for="comments">Comments</label>
+                    <textarea name="comments" id="comments"></textarea>
+                </div>
+
+                <div class="form-row">
+                    <div class="spacer"></div>
+                    <input type="submit" value="Sign Up">
+                </div>
+
+            </fieldset>
+        </form>
+    </main>
+    <footer>
+        <p>&copy; Kin Chung Ng 2026</p>
+    </footer>
+
+</body>
+</html>
