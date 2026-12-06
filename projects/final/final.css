@@ -1,3 +1,100 @@
-body{
+body {
     font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    background: url(background_picture.jpg) repeat rgb(75, 49, 12);
 }
+
+.current {
+    color: rgb(165, 162, 162);
+}
+
+header, nav {
+    position: fixed;
+    background-color: rgb(0, 44, 1);
+    color: rgb(186, 129, 49);
+    width: 100%;
+}
+
+nav {
+    top: 50px;
+    display: flex;
+    background-color: rgb(121, 82, 28);
+    justify-content: space-around;
+}
+
+nav a {
+    display: block;
+    padding: 5px 20px;
+    background-color: rgb(121, 82, 28);
+    color: black;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+    background-color: rgb(179, 125, 50);
+    color:  black;
+}
+
+main {
+    padding-top: 90px;
+    color: rgb(0, 0, 0);
+}
+
+table {
+    border: 1px solid black;
+    border-collapse: separate;
+    margin: 20px ;
+}
+
+table th, td {
+    border: 1px solid black;
+}
+
+table tbody th, table thead th {
+    background-color: rgb(3, 57, 4);
+    color: rgb(159, 108, 37);
+}
+
+table tbody tr:nth-child(even) {
+    background-color: rgb(31, 209, 0)
+}
+table tbody tr:nth-child(odd) {
+    background-color: rgb(17, 116, 0)
+}
+
+table tbody tr td:last-child {
+    text-align: center;
+}
+
+.bold {
+    font-weight: bold;
+}
+
+main li{
+    padding: 5px;
+
+}
+
+
+@media ONLY screen AND (max-width: 680px) {
+    header, nav {
+        position: static;
+        /* top: auto; */
+    }
+
+    main {
+        padding-top: 0;
+        width: 100%;
+    }
+
+    nav {
+        flex-direction: column;
+        background-color: rgb(0, 44, 1);
+    }
+
+    nav a {
+        border-bottom: 1px solid white;
+        padding: 15px 10px;
+    }
+} 
